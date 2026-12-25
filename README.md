@@ -1,36 +1,36 @@
-Tic Tac Toe Game
+# Tic Tac Toe Game
 
-This is a web-based Tic Tac Toe game built using HTML, CSS, and JavaScript. In this game, the player competes against the computer. The goal is to get three marks in a row, column, or diagonal before the computer does.
+A browser-based Tic Tac Toe game where you play against the computer. Built with HTML, CSS, and JavaScript.
 
-I built this project to practice my frontend development skills and improve my understanding of JavaScript game logic.
+This project was created as a way to practice frontend development and explore JavaScript game logic.
 
-Features:
-  Play against the computer.
+## Features
 
-  Interactive game board.
+- Play against the computer
+- Interactive game board
+- Automatic winner detection
+- Draw detection
+- Restart the game anytime
+- Simple and clean interface
 
-  Automatic winner detection.
+## Built With
 
-  Detects when the game ends in a draw.
+- HTML5
+- CSS3
+- JavaScript
 
-  Option to restart the game.
+## Project Structure
 
-  Simple and user-friendly interface.
+```text
+Tic-Tac-Toe/
+├── ttt.html
+├── ttt.css
+├── ttt.js
+└── README.md
+```
 
-Technologies Used:
-  HTML5
-  CSS3
-  JavaScript
+## Author
 
-Project Structure
-  Tic-Tac-Toe/
-  │
-  ├── index.html
-  ├── style.css
-  ├── script.js
-  └── README.md
-
-Author
-  *Raushan Raj*
+**Raushan Raj**
 
 GitHub: [raushann06](https://github.com/raushann06)
