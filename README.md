@@ -5,38 +5,32 @@ This is a web-based Tic Tac Toe game built using HTML, CSS, and JavaScript. In t
 I built this project to practice my frontend development skills and improve my understanding of JavaScript game logic.
 
 Features:
+  Play against the computer.
 
-Play against the computer.
+  Interactive game board.
 
-Interactive game board.
+  Automatic winner detection.
 
-Automatic winner detection.
+  Detects when the game ends in a draw.
 
-Detects when the game ends in a draw.
+  Option to restart the game.
 
-Option to restart the game.
-
-Simple and user-friendly interface.
+  Simple and user-friendly interface.
 
 Technologies Used:
-
-HTML5
-
-CSS3
-
-JavaScript
+  HTML5
+  CSS3
+  JavaScript
 
 Project Structure
-
-Tic-Tac-Toe/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+  Tic-Tac-Toe/
+  │
+  ├── index.html
+  ├── style.css
+  ├── script.js
+  └── README.md
 
 Author
-
-*Raushan Raj*
+  *Raushan Raj*
 
 GitHub: [raushann06](https://github.com/raushann06)
